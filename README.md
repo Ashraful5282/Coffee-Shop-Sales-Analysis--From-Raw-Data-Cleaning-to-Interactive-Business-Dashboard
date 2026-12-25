@@ -49,11 +49,6 @@ Designed an interactive Excel dashboard featuring:
 - Timeline Filters
 - Dashboard Design & Data Visualization
 
-### Dashboard Preview
-
-![Coffee Shop Sales Analysis](Cofee_shop_Dashboard.pdf)
-
----
 
 # Project Outcome
 

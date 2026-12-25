@@ -51,7 +51,7 @@ Designed an interactive Excel dashboard featuring:
 
 ### Dashboard Preview
 
-![Coffee Shop Sales Analysis](Coffee Shop Dashboad.pdf)
+![Coffee Shop Sales Analysis](Cofee_shop_Dashboard.pdf)
 
 ---
 
